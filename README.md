@@ -1,4 +1,4 @@
-<h3 align="center">📚 My Library</h3>
+<h3 align="center">📚 My fav books</h3>
 
 <table align="center">
   <tr>
