@@ -1,4 +1,3 @@
-## Hi there 👋
 ## My Tech Skills
 <p align="left">
   <a href="https://skillicons.dev">
