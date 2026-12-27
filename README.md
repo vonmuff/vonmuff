@@ -14,7 +14,7 @@
       <img src="https://m.media-amazon.com/images/I/71qqdgkTxRL._UF1000,1000_QL80_.jpg" width="150" alt="Atomic Habits">
       <br>
       <b>Wladston Ferreira Filho</b><br>
-      <sub>Computer science distilled pdf</sub><br>
+      <sub>Computer science distilled</sub><br>
       <span>⭐⭐⭐☆☆</span>
     </td>
      <td align="center" width="33%">
