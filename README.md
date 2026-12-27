@@ -1,10 +1,3 @@
-## My Tech Skills
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,git,cmake,docker" />
-  </a>
-</p>
-
 <h3 align="center">📚 My Library</h3>
 
 <table align="center">
